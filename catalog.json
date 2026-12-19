@@ -42,6 +42,13 @@
       "year": 2016,
       "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
       "locator": "§9.4 Ohm’s Law，欧姆元件的线性关系及适用范围。"
+    },
+    {
+      "id": "li-li-2016-cantilever",
+      "title": "Dao-Kui Li and Xian-Fang Li · Large deflection and rotation of Timoshenko beams with frictional end supports under three-point bending",
+      "year": 2016,
+      "url": "https://doi.org/10.1016/j.crme.2016.01.007",
+      "locator": "Comptes Rendus Mécanique 344(8), 556–568；PDF 第 7 页式（59），只采用线性梁比较式，不采用论文大转角或摩擦支承结论。"
     }
   ],
   "tasks": [
@@ -140,6 +147,15 @@
       "source": "einstein",
       "issue": 9,
       "example": "collinear"
+    },
+    {
+      "id": "cantilever-boundary",
+      "role": "modeler",
+      "title": "给悬臂梁端部挠度划定忽略剪切变形的边界",
+      "brief": "对理想悬臂梁横向端部点载荷，比较 Euler–Bernoulli 与 Timoshenko 端部挠度；用正例、反例与拒选测试核对容差边界。",
+      "depends": [],
+      "source": "li-li-2016-cantilever",
+      "issue": 60
     }
   ]
 }

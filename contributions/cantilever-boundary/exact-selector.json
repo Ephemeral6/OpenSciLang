@@ -1,0 +1,19 @@
+{
+  "task": "cantilever-boundary",
+  "source": "li-li-2016-cantilever",
+  "kind": "proposal",
+  "draft": {
+    "summary": "用精确分数判断 Euler–Bernoulli 端部挠度相对 Timoshenko 参考模型的差异是否在容限内。",
+    "artifact": "进入 tools/beam-selector，运行 python -B -m unittest discover -s tests -v、python -B beam_selector.py examples/equality.json、python -B formal/verify_boundary.py（最后一项需 SymPy）。",
+    "evidence": [
+      "线性梁比较式见论文 PDF 第 7 页式（59），参数与上下文见 Issue #60。",
+      "容限 1% 时，120 mm 梁的相对差异为 9/1259，选 Euler–Bernoulli；60 mm 梁为 18/643，选 Timoshenko。",
+      "同为 L/h=10 时，两组材料的相对差异为 3/503 与 21/2521，跨越 0.7% 容限。相对差异等于容限时仍选 Euler–Bernoulli，纯端部力矩不支持。",
+      "PR #61 报告 7 组测试和 8,748 组精确算术对照。"
+    ],
+    "limitations": [
+      "为理想化静态小变形模型间的比较，不是物理误差界；没有三维解或实测验证。",
+      "没有 Rattle/AnTT 构建或证明回执；目录格式检查不代表独立核验或形式化证明。"
+    ]
+  }
+}
