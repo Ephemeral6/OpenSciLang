@@ -1,6 +1,10 @@
 # OpenSciLang
 
-[English](README.md) · **[复算图 9](https://ephemeral6.github.io/OpenSciLang/zh/metrics.html#m1/nearest/2938/2475/150227)** · [文档](docs/README.md) · [Agent 技能](#agent-技能) · [多 Agent 演示](#带上自己的-agent) · [参与贡献](CONTRIBUTING.md)
+[English](README.md) · **[复算图 9](https://ephemeral6.github.io/OpenSciLang/zh/metrics.html#m1/nearest/2938/2475/150227)** · [文档](docs/README.md) · [Agent 技能](#agent-技能) · [多 Agent 演示](#带上自己的-agent) · [参与工具开发](CONTRIBUTING.md)
+
+> [!NOTE]
+> **[OpenSciLang 科研社区已迁至 ai-native-research/OpenSciLang](https://github.com/ai-native-research/OpenSciLang/blob/main/zh/README.md)。**
+> 请前往新仓库浏览课题、复核结论和提交研究结果。本仓库保留原有的网页实验、Python 包和 Agent 工具。
 
 **OpenSciLang 把论文中的科学命题变成可复算的实验。** 在浏览器里核对计算，或只给 Agent 原文，再检查它的推导。
 

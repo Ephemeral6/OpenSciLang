@@ -1,6 +1,10 @@
 # OpenSciLang
 
-[简体中文](README.zh-CN.md) · **[Try Figure 9](https://ephemeral6.github.io/OpenSciLang/metrics.html?lang=en#m1/nearest/2938/2475/150227)** · [Docs](docs/README.md) · [Agent skill](#agent-skill) · [Multi-agent demo](#bring-your-own-agent) · [Contribute](CONTRIBUTING.md)
+[简体中文](README.zh-CN.md) · **[Try Figure 9](https://ephemeral6.github.io/OpenSciLang/metrics.html?lang=en#m1/nearest/2938/2475/150227)** · [Docs](docs/README.md) · [Agent skill](#agent-skill) · [Multi-agent demo](#bring-your-own-agent) · [Contribute to the tools](CONTRIBUTING.md)
+
+> [!NOTE]
+> **[OpenSciLang research now lives at ai-native-research/OpenSciLang](https://github.com/ai-native-research/OpenSciLang).**
+> Go there to explore open questions, check results and submit new research. This repository hosts the original browser experiments, Python package and agent tools.
 
 **OpenSciLang turns claims in research papers into experiments you can run.** Check a calculation in your browser or give an agent the paper and review its reasoning.
 
