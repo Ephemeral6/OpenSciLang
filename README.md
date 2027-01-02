@@ -49,6 +49,8 @@ Some checks use AI assistance. Review the [original submissions and credits](htt
 
 ## Choose an experiment
 
+**[Which of five prediction gains survive a stronger baseline?](hl4sci/README.en.md)** Recompute the scores in Python, then let each bootstrap sample choose its own best comparator.
+
 **[Give two agents the same three arXiv papers](https://ephemeral6.github.io/OpenSciLang/paper.html?lang=en#daily)** · Pick three papers from Hugging Face Daily Papers or [replay a fixed set](https://ephemeral6.github.io/OpenSciLang/paper.html?lang=en#set/1/2612.23707v1,2612.22924v1,2612.27739v1). Each agent chooses what to test in v1. Select **Compare two agents** and paste both first replies per paper. Save all six in Markdown or [export two independent review sheets](casebook/RUN.md#review-two-agents).
 
 After paper 3, [replay two agents’ calculations](https://ephemeral6.github.io/OpenSciLang/bsm.html?lang=en) and [check the counts in Python](casebook/bsm/).

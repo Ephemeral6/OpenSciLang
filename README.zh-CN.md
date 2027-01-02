@@ -49,6 +49,8 @@ python -m openscilang audit --demo --lang zh
 
 ## 选择实验
 
+**[五项预测优势中，有几项经得起更换对照？](hl4sci/README.md)** 用 Python 复算冻结分数，再让每轮配对重抽各自选出最强对照。
+
 **[让两个 Agent 盲读同三篇 arXiv 论文](https://ephemeral6.github.io/OpenSciLang/zh/paper.html#daily)** · 从 Hugging Face Daily Papers 选取三篇，或[复现固定题单](https://ephemeral6.github.io/OpenSciLang/zh/paper.html#set/1/2612.23707v1,2612.22924v1,2612.27739v1)。双方都读初版，自行选取要检验的主张。勾选「对照两个 Agent 的首答」，逐篇粘贴 A、B 的原答。可以把六份首答存成一份 Markdown，也可以[生成两份独立评审页](casebook/RUN.md#复核两个-agent)。
 
 做完第 3 篇，试试[复算两份 Agent 首答](https://ephemeral6.github.io/OpenSciLang/zh/bsm.html)，再用 [Python 独立核对](casebook/bsm/#中文)。
